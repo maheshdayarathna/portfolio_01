@@ -1,4 +1,4 @@
-import { ArrowBigDown, ArrowBigDownDashIcon, ArrowBigDownIcon, ArrowDown, ArrowDown01, ArrowDownCircle, ArrowDownFromLine } from "lucide-react"
+import { ArrowBigDownIcon } from "lucide-react"
 
 
 export const HeroSection = () => {
